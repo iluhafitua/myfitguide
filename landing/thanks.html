@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Спасибо за покупку — myfitguide.netlify.app</title>
+<link rel="stylesheet" href="legal.css">
+<style>
+ul { list-style:none; padding:0; margin:30px 0; display:grid; gap:12px; }
+li a { display:flex; justify-content:space-between; align-items:center; gap:16px; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:14px; padding:18px 22px; text-decoration:none; color:#fff; border-left:4px solid var(--g); font-weight:700; }
+li a::after { content:attr(data-dl); font-weight:700; font-size:13px; color:var(--g); white-space:nowrap; text-transform:uppercase; }
+li a:hover { box-shadow:0 0 20px rgba(57,255,20,.25); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top"><a class="logo" href="https://myfitguide.netlify.app/"><b>FIT</b>GUIDE</a>
+    <div class="lang" role="group" aria-label="Язык / Language"><button data-l="ru">RU</button><button data-l="en">EN</button><button data-l="de">DE</button></div></div>
+  <h1 id="t-h"></h1>
+  <p id="t-p"></p>
+  <ul id="list"></ul>
+  <p class="small" id="t-s"></p>
+  <footer><a href="impressum.html" data-doc="impressum">Impressum</a></footer>
+</main>
+<script>
+// shortcut: прямые ссылки на файлы, их можно переслать; для защиты — выдача файла через платёжный сервис или бота
+const IDS = ["guide-01", "guide-02", "guide-03", "guide-04", "guide-05", "guide-06", "guide-07"];
+const EMAIL = '<span class="fill">[email]</span>';
+const L = {
+  ru: { dir: "", h: "Спасибо <span>за покупку!</span>", p: "Нажмите на гайд, чтобы скачать его. Сохраните файл на телефон или компьютер — он останется у вас навсегда.",
+    s: `Не скачивается? Напишите на ${EMAIL}, и мы пришлём файл вручную. Перед началом тренировок проконсультируйтесь с врачом.`,
+    dl: "Скачать ↓",
+    g: [["Похудение для девушек", "01_pohudenie_dlya_devushek"], ["Похудение для мужчин", "02_pohudenie_dlya_muzhchin"], ["Укрепление спины", "03_ukreplenie_spiny"],
+        ["Восстановление после беременности", "04_vosstanovlenie_posle_beremennosti"], ["Реабилитация после операции", "05_reabilitaciya_posle_operacii"],
+        ["Набор мышечной массы для мужчин", "06_nabor_massy_dlya_muzhchin"], ["Набор мышечной массы для девушек", "07_nabor_massy_dlya_devushek"]] },
+  en: { dir: "en/", h: "Thank you <span>for your purchase!</span>", p: "Tap a guide to download it. Save the file to your phone or computer — it's yours forever.",
+    s: `Download not working? Write to ${EMAIL} and we'll send you the file manually. Consult your doctor before you start training.`,
+    dl: "Download ↓",
+    g: [["Weight Loss for Women", "01_weight_loss_women"], ["Weight Loss for Men", "02_weight_loss_men"], ["Strong Back", "03_strong_back"],
+        ["Postpartum Recovery", "04_postpartum_recovery"], ["Rehab after Surgery", "05_rehab_after_surgery"],
+        ["Muscle Gain for Men", "06_muscle_gain_men"], ["Muscle Gain for Women", "07_muscle_gain_women"]] },
+  de: { dir: "de/", h: "Danke <span>für deinen Kauf!</span>", p: "Tippe auf einen Guide, um ihn herunterzuladen. Speichere die Datei auf Handy oder Computer – sie gehört dir für immer.",
+    s: `Download klappt nicht? Schreib an ${EMAIL}, dann schicken wir dir die Datei manuell. Sprich vor Trainingsbeginn mit deinem Arzt.`,
+    dl: "Herunterladen ↓",
+    g: [["Abnehmen für Frauen", "01_abnehmen_frauen"], ["Abnehmen für Männer", "02_abnehmen_maenner"], ["Starker Rücken", "03_starker_ruecken"],
+        ["Rückbildung nach der Schwangerschaft", "04_rueckbildung_nach_schwangerschaft"], ["Reha nach einer Operation", "05_reha_nach_operation"],
+        ["Muskelaufbau für Männer", "06_muskelaufbau_maenner"], ["Muskelaufbau für Frauen", "07_muskelaufbau_frauen"]] },
+};
+const PDF_DIR = "../pdf/"; // при загрузке на хостинг поменять на путь к папке с PDF
+const item = new URLSearchParams(location.search).get("item");
+const ids = IDS.includes(item) ? [item] : IDS; // ?item=bundle или без параметра — все 7
+function setLang(l) {
+  if (!L[l]) l = "ru";
+  const t = L[l], $ = id => document.getElementById(id);
+  $("t-h").innerHTML = t.h; $("t-p").textContent = t.p; $("t-s").innerHTML = t.s;
+  $("list").replaceChildren(...ids.map(id => {
+    const [title, slug] = t.g[IDS.indexOf(id)], li = document.createElement("li"), a = document.createElement("a");
+    a.href = PDF_DIR + t.dir + slug + ".pdf"; a.download = slug + ".pdf"; a.textContent = title; a.dataset.dl = t.dl;
+    li.append(a); return li;
+  }));
+  document.querySelectorAll("[data-doc]").forEach(a => a.href = a.dataset.doc + (l === "ru" ? "" : "." + l) + ".html");
+  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("on", b.dataset.l === l));
+  document.documentElement.lang = l;
+  try { localStorage.setItem("lang", l); } catch {}
+}
+document.querySelectorAll(".lang button").forEach(b => b.onclick = () => setLang(b.dataset.l));
+let saved = null; try { saved = localStorage.getItem("lang"); } catch {}
+const nl = (navigator.language || "ru").slice(0, 2);
+setLang(saved || (nl === "de" ? "de" : nl === "en" ? "en" : "ru"));
+</script>
+</body>
+</html>

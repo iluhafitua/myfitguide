@@ -1,0 +1,13 @@
+# В репозиторий идут только сайт и приложение. Тексты гайдов, PDF и сборка остаются локально.
+/*
+!/.gitignore
+!/README.md
+!/landing/
+!/netlify/
+/netlify/*
+!/netlify/functions/
+/netlify/functions/*
+!/netlify/functions/unlock/
+/netlify/functions/unlock/*
+!/netlify/functions/unlock/unlock.js
+.DS_Store

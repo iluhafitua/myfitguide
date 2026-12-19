@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>myfitguide.netlify.app — программы тренировок и питания</title>
+<link rel="canonical" href="https://myfitguide.netlify.app/">
+<meta property="og:url" content="https://myfitguide.netlify.app/">
+<meta property="og:title" content="myfitguide.netlify.app — программы тренировок и питания">
+<meta name="description" content="7 гайдов: похудение и набор мышечной массы для девушек и мужчин, укрепление спины, восстановление после беременности и после операции. Дома и в зале, с меню на неделю.">
+<meta name="theme-color" content="#07080a">
+<link rel="preload" href="fonts/unbounded-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js"); try { if (sessionStorage.getItem("seen")) document.documentElement.classList.add("seen"); sessionStorage.setItem("seen", 1); } catch {}</script>
+<style>
+@font-face{font-family:'PT Sans';font-weight:400;font-display:swap;src:url(fonts/ptsans-400-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'PT Sans';font-weight:400;font-display:swap;src:url(fonts/ptsans-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'PT Sans';font-weight:400;font-display:swap;src:url(fonts/ptsans-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'PT Sans';font-weight:700;font-display:swap;src:url(fonts/ptsans-700-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'PT Sans';font-weight:700;font-display:swap;src:url(fonts/ptsans-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'PT Sans';font-weight:700;font-display:swap;src:url(fonts/ptsans-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Unbounded';font-weight:800;font-display:swap;src:url(fonts/unbounded-800-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Unbounded';font-weight:800;font-display:swap;src:url(fonts/unbounded-800-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Unbounded';font-weight:800;font-display:swap;src:url(fonts/unbounded-800-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root { --display:"Unbounded","Arial Black",Impact,sans-serif; --bg:#07080a; --ink:#fff; --muted:#a3acb6; --line:rgba(255,255,255,.1); --g:#39FF14; --b:#2563EB; --card:rgba(17,20,25,.72); }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; overflow-x:clip; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:'PT Sans','Helvetica Neue',Arial,sans-serif; font-size:17px; -webkit-tap-highlight-color:transparent; text-rendering:optimizeLegibility; line-height:1.55; overflow-x:clip; }
+a { color:inherit; }
+::selection { background:var(--g); color:#050605; }
+html { scrollbar-color:rgba(57,255,20,.45) var(--bg); }
+button, .btn { touch-action:manipulation; }
+h1,h2,h3 { margin:0; line-height:1.1; text-wrap:balance; }
+.display { font-family:var(--display); font-weight:800; text-transform:uppercase; letter-spacing:-.02em; }
+.green { color:var(--g); }
+.wrap { max-width:1140px; margin:0 auto; padding:0 24px; position:relative; z-index:1; }
+
+/* фон: 3D-фигуры в дымке */
+.bg { position:fixed; inset:0; z-index:0; pointer-events:none;
+  background: radial-gradient(60% 50% at 10% 90%, rgba(37,99,235,.28), transparent 70%),
+              radial-gradient(50% 45% at 92% 80%, rgba(57,255,20,.14), transparent 70%),
+              radial-gradient(80% 60% at 50% 20%, #15181d, var(--bg) 75%); }
+.bg img { position:absolute; bottom:0; height:96vh; width:auto; opacity:.55;
+  -webkit-mask-image:radial-gradient(60% 55% at 50% 50%, #000 55%, transparent 100%); mask-image:radial-gradient(60% 55% at 50% 50%, #000 55%, transparent 100%); }
+.bg .girl { left:-4vw; filter:saturate(.7) contrast(1.05); }
+.bg .guy { right:-6vw; filter:contrast(1.1); }
+.bg::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(7,8,10,.15) 0%, rgba(7,8,10,.78) 35%, rgba(7,8,10,.78) 65%, rgba(7,8,10,.15) 100%); }
+
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--g); color:#050605; text-decoration:none; padding:15px 28px; border-radius:40px; font-weight:700; border:0; font-size:16px; cursor:pointer; font-family:inherit; text-transform:uppercase; letter-spacing:.04em; box-shadow:0 0 24px rgba(57,255,20,.35); transition:transform .15s ease, box-shadow .15s ease; }
+@media (hover:hover) { .btn:hover { transform:translateY(-1px); box-shadow:0 0 34px rgba(57,255,20,.55); } }
+.btn:active { transform:scale(.97); }
+.btn:focus-visible, button:focus-visible, a:focus-visible { outline:3px solid var(--b); outline-offset:3px; }
+.btn.ghost { background:transparent; color:#fff; border:2px solid rgba(255,255,255,.5); box-shadow:none; }
+@media (hover:hover) { .btn.ghost:hover { border-color:var(--g); color:var(--g); } nav .links a:hover { color:#fff; } .arrow:hover { border-color:var(--g); color:var(--g); } #gd .x:hover { color:#fff; } }
+
+.lined { display:flex; align-items:center; justify-content:center; gap:18px; text-transform:uppercase; font-weight:700; letter-spacing:.08em; font-size:14px; color:#dfe5ea; }
+.lined::before, .lined::after { content:""; width:60px; height:2px; background:var(--g); flex:none; }
+
+nav { display:flex; justify-content:space-between; align-items:center; padding:22px 0; }
+.logo { font-family:var(--display); font-weight:800; letter-spacing:-.01em; text-transform:uppercase; font-size:clamp(26px,3.2vw,36px); line-height:1; text-decoration:none; }
+.logo b { color:var(--g); }
+nav .links a { text-decoration:none; margin-left:24px; font-size:15px; color:var(--muted); }
+nav .right { display:flex; align-items:center; gap:22px; }
+.appbtn { display:flex; align-items:center; gap:8px; text-decoration:none; font-weight:700; font-size:14px; color:#fff; border:1px solid rgba(255,255,255,.18); border-radius:999px; padding:4px 14px 4px 4px; transition:border-color .2s, color .2s; }
+.appbtn img { border-radius:8px; display:block; }
+@media (hover:hover) { .appbtn:hover { border-color:var(--g); color:var(--g); } }
+.lang { display:flex; border:1px solid rgba(255,255,255,.18); border-radius:999px; padding:3px; }
+.lang button { background:none; border:0; color:var(--muted); font-family:inherit; font-weight:700; font-size:12px; line-height:1; letter-spacing:.06em; padding:7px 10px; border-radius:999px; cursor:pointer; }
+.lang button.on { background:var(--g); color:#0a0b0e; }
+
+.hero { text-align:center; padding:60px 0 70px; }
+.hero h1 { font-size:clamp(25px,8.2vw,92px); margin:28px 0 18px; }
+.hero h1 span { display:block; }
+.hero h1 .w { color:#fff; font-size:max(.46em, 13px); margin-top:14px; letter-spacing:0; }
+.hero p.lead { max-width:640px; margin:0 auto 34px; color:#cfd6dc; font-size:19px; }
+.hero .cta { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+.icons { display:flex; justify-content:center; gap:34px; flex-wrap:wrap; margin-top:54px; }
+.icons div { display:flex; align-items:center; gap:10px; font-size:13px; font-weight:700; text-transform:uppercase; text-align:left; line-height:1.25; color:#e6ebef; }
+.icons svg { width:34px; height:34px; flex:none; }
+
+section { padding:80px 0; }
+.sec-head { text-align:center; margin-bottom:30px; }
+.sec-head h2 { font-size:clamp(26px,4vw,44px); margin:0 0 12px; }
+.sec-head p { color:var(--muted); margin:0 auto; max-width:620px; }
+
+/* 3D-карусель */
+.stage { --w:220px; --r:330px; height:440px; perspective:1400px; position:relative; margin-top:10px; touch-action:pan-y; user-select:none; }
+.ring { position:absolute; left:50%; top:30px; width:var(--w); height:calc(var(--w) * 1.414); margin-left:calc(var(--w) / -2); transform-style:preserve-3d; transition:transform .8s cubic-bezier(.2,.7,.2,1); }
+.ring button { position:absolute; inset:0; padding:0; border:0; background:none; cursor:pointer; border-radius:8px; transform:rotateY(calc(var(--i) * var(--step))) translateZ(var(--r)); transition:filter .5s, opacity .5s; filter:brightness(.45) saturate(.7); backface-visibility:hidden; -webkit-backface-visibility:hidden; }
+.ring button.on { filter:none; }
+.ring img { width:100%; height:100%; display:block; border-radius:8px; box-shadow:0 20px 50px rgba(0,0,0,.6); -webkit-box-reflect:below 6px linear-gradient(transparent 72%, rgba(255,255,255,.14)); }
+.ring button.on img { box-shadow:0 0 0 2px var(--g), 0 0 40px rgba(57,255,20,.35), 0 20px 50px rgba(0,0,0,.6); }
+.arrows { position:absolute; inset:0; display:flex; justify-content:space-between; align-items:center; pointer-events:none; }
+.arrow { pointer-events:auto; width:54px; height:54px; display:grid; place-items:center; border-radius:50%; border:2px solid rgba(255,255,255,.35); background:rgba(7,8,10,.6); color:#fff; cursor:pointer; transition:border-color .2s, color .2s, transform .15s; }
+.arrow:active { transform:scale(.92); }
+.arrow svg { width:22px; height:22px; }
+.dots { display:flex; justify-content:center; gap:2px; margin:8px 0 22px; }
+.dots button { width:26px; height:26px; display:grid; place-items:center; border:0; background:none; cursor:pointer; padding:0; }
+.dots button::before { content:""; width:10px; height:10px; border-radius:50%; background:rgba(255,255,255,.25); transition:background .3s, transform .3s; }
+.dots button.on::before { background:var(--g); box-shadow:0 0 10px var(--g); transform:scale(1.2); }
+
+.info { max-width:820px; margin:0 auto; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px 28px; display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center; }
+.info .meta { color:var(--g); font-weight:700; font-size:13px; letter-spacing:.1em; text-transform:uppercase; }
+.info h3 { font-size:26px; margin:6px 0 8px; }
+.info p { color:#cfd6dc; margin:0; font-size:16px; max-width:52ch; }
+.acts { display:flex; gap:10px; justify-content:center; }
+.acts .btn { padding:13px 22px; font-size:14px; }
+.buy { text-align:center; }
+.price { font-family:var(--display); font-weight:800; font-size:32px; margin-bottom:12px; font-variant-numeric:tabular-nums; }
+
+/* пакет */
+.bundle { position:relative; border-radius:28px; padding:56px; overflow:hidden; border:1px solid rgba(57,255,20,.35);
+  background: radial-gradient(70% 90% at 0% 100%, rgba(37,99,235,.35), transparent 60%), radial-gradient(60% 80% at 100% 0%, rgba(57,255,20,.18), transparent 60%), #0c0f13;
+  display:grid; grid-template-columns:1.2fr .8fr; gap:40px; align-items:center; }
+.bundle h2 { font-size:clamp(30px,4vw,48px); margin:14px 0 16px; }
+.bundle .tag { display:inline-block; background:var(--g); color:#050605; font-weight:700; padding:5px 12px; border-radius:20px; font-size:13px; letter-spacing:.06em; text-transform:uppercase; }
+.bundle ul { list-style:none; padding:0; margin:0; columns:2; column-gap:24px; font-size:15px; color:#dfe5ea; }
+.bundle li { margin-bottom:6px; break-inside:avoid; }
+.bundle li::before { content:"✓ "; color:var(--g); font-weight:700; }
+.bundle .price { font-size:52px; margin:0; }
+.bundle .old { text-decoration:line-through; color:#7d8791; font-size:22px; display:block; }
+.bundle .save { color:var(--g); font-weight:700; margin:6px 0 18px; }
+.covers-fan { display:flex; margin-bottom:24px; }
+.covers-fan img { width:clamp(38px,12vw,56px); height:auto; border-radius:4px; margin-right:-18px; box-shadow:0 6px 16px rgba(0,0,0,.6); border:1px solid rgba(255,255,255,.15); }
+
+.steps { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; counter-reset:s; }
+.step { padding:28px; border:1px solid var(--line); background:var(--card); border-radius:16px; }
+.step::before { counter-increment:s; content:"0" counter(s); font-family:var(--display); font-weight:800; font-size:28px; color:var(--g); }
+.step h3 { font-size:20px; margin:10px 0 6px; }
+.step p { margin:0; color:var(--muted); font-size:15px; }
+
+.faq { max-width:860px; margin:0 auto; }
+details { border-bottom:1px solid var(--line); padding:20px 0; }
+summary { cursor:pointer; font-size:19px; font-weight:700; list-style:none; display:flex; justify-content:space-between; gap:20px; }
+summary::-webkit-details-marker { display:none; }
+summary::after { content:"+"; color:var(--g); font-size:28px; line-height:1; flex:none; transition:transform .3s cubic-bezier(.16,1,.3,1); }
+details[open] summary::after { transform:rotate(45deg); }
+details p { color:var(--muted); margin:12px 0 0; }
+
+.disc { padding:40px 0; }
+.disc p { font-size:14px; color:#7d8791; max-width:900px; margin:0 auto; text-align:center; }
+footer { padding:26px 0 40px; font-size:14px; color:#7d8791; border-top:1px solid var(--line); position:relative; z-index:1; }
+footer .wrap { display:flex; gap:18px; flex-wrap:wrap; justify-content:space-between; }
+footer a { color:#a3acb6; }
+
+dialog { border:1px solid rgba(57,255,20,.4); border-radius:20px; padding:32px; max-width:420px; background:#0c0f13; color:#fff; box-shadow:0 30px 60px rgba(0,0,0,.6); }
+dialog::backdrop { background:rgba(0,0,0,.7); }
+dialog[open] { animation:pop .3s cubic-bezier(.16,1,.3,1); }
+dialog[open]::backdrop { animation:fade .3s ease; }
+@keyframes pop { from { opacity:0; transform:translateY(14px) scale(.97); } }
+@keyframes fade { from { opacity:0; } }
+dialog h3 { font-size:24px; margin-bottom:10px; }
+dialog p { color:var(--muted); }
+/* окно гайда: открывается по нажатию на обложку */
+#gd { width:calc(100% - 24px); max-width:560px; max-height:calc(100dvh - 24px); overflow:auto; padding:30px 28px 28px; }
+#gd .x { position:absolute; top:10px; right:10px; width:44px; height:44px; display:grid; place-items:center; background:none; border:0; color:var(--muted); cursor:pointer; }
+#gd .x svg { width:22px; height:22px; }
+#gd .head { display:flex; gap:18px; align-items:center; margin-bottom:14px; padding-right:28px; }
+#gd .head img { width:92px; flex:none; border-radius:8px; box-shadow:0 10px 24px rgba(0,0,0,.6), 0 0 0 1px rgba(57,255,20,.25); }
+#gd .meta { color:var(--g); font-weight:700; font-size:12px; letter-spacing:.1em; text-transform:uppercase; }
+#gd h3 { font-size:24px; margin:6px 0 0; line-height:1.15; }
+#gd p { color:#cfd6dc; margin:0 0 12px; }
+#gd ul { margin:0; padding-left:18px; color:#e6ebef; font-size:15px; }
+#gd li { margin-bottom:5px; } #gd li::marker { color:var(--g); }
+#gd .buy { margin-top:22px; }
+
+@media (max-width:900px) {
+  .bg img { height:60vh; opacity:.22; }
+  .info, .bundle { grid-template-columns:1fr; }
+  .bundle ul { columns:1; }
+  .info { padding:22px; text-align:left; }
+  .info > div { min-width:0; }
+  .info .buy { display:flex; flex-wrap:wrap; align-items:center; gap:12px 16px; }
+  .info .acts { flex:1 1 230px; }
+  .info .acts .btn { flex:1; }
+  .info .price { margin:0; }
+  .bundle { padding:32px 24px; }
+  .steps { grid-template-columns:1fr; }
+  nav .links { display:none; }
+  nav .right { gap:10px; }
+  .appbtn { font-size:13px; padding-right:10px; gap:6px; }
+  .appbtn img { width:24px; height:24px; }
+}
+@media (max-width:420px) {
+  .appbtn { padding:4px; }
+  .appbtn span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+}
+@media (max-width:360px) {
+  .logo { font-size:22px; }
+  .lang button { padding:7px 6px; }
+  .stage { --w:160px; --r:230px; height:330px; }
+  .arrow { width:44px; height:44px; }
+  .lined::before, .lined::after { width:28px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .ring, .ring button { transition:none; } dialog[open], dialog[open]::backdrop { animation:none; } }
+
+/* заставка: пульс-кардиограмма */
+#loader { position:fixed; inset:0; z-index:100; background:var(--bg); display:grid; place-items:center; transition:opacity .5s ease, visibility .5s; }
+#loader.done { opacity:0; visibility:hidden; }
+.seen #loader { display:none; }
+#loader .box { width:min(640px, 86vw); text-align:center; }
+#loader svg { width:100%; height:auto; overflow:visible; }
+#loader path { fill:none; stroke:var(--g); stroke-width:3; stroke-linecap:round; stroke-linejoin:round; filter:drop-shadow(0 0 6px var(--g)) drop-shadow(0 0 14px rgba(57,255,20,.5));
+  stroke-dasharray:1000; stroke-dashoffset:1000; animation:ecg 1.1s cubic-bezier(.5,.1,.3,1) forwards; }
+#loader .dot { fill:var(--g); filter:drop-shadow(0 0 8px var(--g)); offset-path:path("M0 60 H170 L185 60 L195 42 L205 78 L215 60 H250 L268 8 L286 112 L304 60 H350 L366 46 L382 60 H600"); animation:run 1.1s cubic-bezier(.5,.1,.3,1) forwards; }
+#loader .name { margin-top:18px; font-weight:700; letter-spacing:.3em; text-transform:uppercase; font-size:14px; color:#fff; opacity:0; animation:fadein .4s .95s forwards; }
+#loader .name b { color:var(--g); }
+@keyframes ecg { to { stroke-dashoffset:0; } }
+@keyframes run { from { offset-distance:0%; } to { offset-distance:100%; } }
+@keyframes fadein { to { opacity:1; } }
+@media (prefers-reduced-motion:reduce) { #loader path { animation:none; stroke-dashoffset:0; } #loader .dot { display:none; } #loader .name { animation:none; opacity:1; } }
+
+/* кнопки переливаются: течёт градиент + пробегает блик */
+.btn:not(.ghost) { position:relative; overflow:hidden; isolation:isolate;
+  background:linear-gradient(110deg, #39FF14 0%, #2BF5A0 30%, #35D6FF 50%, #2BF5A0 70%, #39FF14 100%); background-size:250% 100%; animation:flow 5s linear infinite; }
+.btn:not(.ghost)::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(105deg, transparent 35%, rgba(255,255,255,.65) 50%, transparent 65%); transform:translateX(-120%); animation:sheen 6s ease-in-out infinite; }
+@keyframes flow { to { background-position:-250% 0; } }
+@keyframes sheen { 0%, 78% { transform:translateX(-120%); } 100% { transform:translateX(120%); } }
+
+/* появление при прокрутке: блоки встают на места, кнопки «загораются» */
+.js .rv { opacity:0; transform:translateY(28px); transition:opacity .6s ease, transform .8s cubic-bezier(.16,1,.3,1); transition-delay:var(--d, 0ms); }
+.js .rv.left { transform:translateX(-44px); }
+.js .rv.right { transform:translateX(44px); }
+.js .rv.zoom { transform:scale(.92); }
+.js .rv.in { opacity:1; transform:none; }
+.js .btn.lit:not(.on) { background:transparent; color:var(--g); border:2px solid var(--g); box-shadow:none; animation:none; }
+.js .btn.lit:not(.on)::after { animation:none; opacity:0; }
+.js .btn.lit.on { box-shadow:0 0 24px rgba(57,255,20,.35), 0 0 0 0 rgba(57,255,20,.7); animation:flow 5s linear infinite, flash 1.1s ease .2s 1; }
+@keyframes flash { 0% { box-shadow:0 0 0 0 rgba(57,255,20,.7); } 60% { box-shadow:0 0 0 18px rgba(57,255,20,0); } 100% { box-shadow:0 0 24px rgba(57,255,20,.35); } }
+@media (prefers-reduced-motion:reduce) {
+  .js .rv { opacity:1; transform:none; transition:none; }
+  .btn:not(.ghost), .btn:not(.ghost)::after, .js .btn.lit.on { animation:none; }
+}
+/* иконки подпрыгивают, пока страницу листают: класс hop ставит скрипт */
+.icons svg { filter:drop-shadow(0 0 5px rgba(57,255,20,.5)); }
+.icons svg.hop { animation:hop .55s cubic-bezier(.3,.7,.4,1); }
+.icons div:nth-child(2) svg.hop { animation-delay:.07s; }
+.icons div:nth-child(3) svg.hop { animation-delay:.14s; }
+.icons div:nth-child(4) svg.hop { animation-delay:.21s; }
+@keyframes hop { 0%,100% { transform:none; } 35% { transform:translateY(-12px) scale(1.08); } 60% { transform:translateY(0) scale(1.06,.94); } 80% { transform:translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) { .icons svg.hop { animation:none; } }
+</style>
+</head>
+<body>
+<div id="loader" role="status" aria-label="Загрузка сайта">
+  <div class="box">
+    <svg viewBox="0 0 600 120" aria-hidden="true"><path d="M0 60 H170 L185 60 L195 42 L205 78 L215 60 H250 L268 8 L286 112 L304 60 H350 L366 46 L382 60 H600" pathLength="1000"/><circle class="dot" r="5"/></svg>
+    <div class="name"><b>my</b>fitguide</div>
+  </div>
+</div>
+<noscript><style>#loader{display:none}</style></noscript>
+
+
+<div class="bg" aria-hidden="true">
+  <img class="girl" src="img/bg_woman.webp" alt="">
+  <img class="guy" src="img/bg_man.webp" alt="">
+</div>
+
+<header class="wrap">
+  <nav aria-label="Основная навигация">
+    <a class="logo" href="https://myfitguide.netlify.app/"><b>FIT</b>GUIDE</a>
+    <div class="right"><div class="links"><a href="#guides" data-i="n1">Гайды</a><a href="#bundle" data-i="n2">Пакет</a><a href="#faq" data-i="n3">Вопросы</a></div>
+    <a class="appbtn" href="app/"><img src="app/icons/icon-192.png" width="28" height="28" alt=""><span data-i="n4">Приложение</span></a>
+    <div class="lang" role="group" aria-label="Язык / Language"><button data-l="ru">RU</button><button data-l="en">EN</button><button data-l="de">DE</button></div></div>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="lined" data-i="h0">Тренировки. Питание. Готовый план.</div>
+    <h1 class="display" data-i="h1"><span class="green">7 программ</span><span class="w">тренировок и питания</span></h1>
+    <p class="lead" data-i="h2">Программа на 6–8 недель под вашу цель: похудение, набор массы, здоровая спина, восстановление после родов или операции. Дома или в зале, с меню на неделю.</p>
+    <div class="cta">
+      <a class="btn" href="#guides" data-i="h3">Выбрать гайд</a>
+      <a class="btn ghost" href="#bundle" data-i="h4">Все 7 со скидкой 47%</a>
+    </div>
+    <div class="icons">
+      <div><svg viewBox="0 0 24 24" fill="#39FF14" aria-hidden="true"><rect x="2" y="9" width="3" height="6" rx="1"/><rect x="5" y="7" width="3" height="10" rx="1"/><rect x="8" y="11" width="8" height="2"/><rect x="16" y="7" width="3" height="10" rx="1"/><rect x="19" y="9" width="3" height="6" rx="1"/></svg><span data-i="c1">Тренировки<br>дома и в зале</span></div>
+      <div><svg viewBox="0 0 24 24" fill="#39FF14" aria-hidden="true"><path d="M12 7c-2-2-7-2-7 4 0 5 4 9 7 9s7-4 7-9c0-6-5-6-7-4z"/><path d="M12 7c0-2 1-4 3-5" stroke="#39FF14" stroke-width="1.6" fill="none"/></svg><span data-i="c2">Меню<br>на 7 дней</span></div>
+      <div><svg viewBox="0 0 24 24" fill="#39FF14" aria-hidden="true"><path d="M13 2 5 14h6l-2 8 8-12h-6z"/></svg><span data-i="c3">Восстановление<br>и энергия</span></div>
+      <div><svg viewBox="0 0 24 24" fill="#39FF14" aria-hidden="true"><rect x="3" y="14" width="4" height="7"/><rect x="10" y="10" width="4" height="11"/><rect x="17" y="6" width="4" height="15"/><path d="M3 10 9 5l4 3 7-6" stroke="#39FF14" stroke-width="1.8" fill="none"/></svg><span data-i="c4">Трекер<br>результата</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="guides" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="display" data-i="g1">Выберите <span class="green">свой гайд</span></h2>
+      <p data-i="g2">Нажмите на обложку, чтобы увидеть, что внутри.</p>
+    </div>
+    <div class="stage" id="stage">
+      <div class="ring" id="ring"></div>
+      <div class="arrows"><button class="arrow" id="prev" aria-label="Предыдущий гайд" data-a="a1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arrow" id="next" aria-label="Следующий гайд" data-a="a2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+    <div class="dots" id="dots" role="group" aria-label="Гайды"></div>
+    <article class="info" id="info" aria-live="polite">
+      <div>
+        <div class="meta" id="i-meta"></div>
+        <h3 id="i-title"></h3>
+        <p id="i-for"></p>
+      </div>
+      <div class="buy"><div class="price" data-i="g3">$9.90</div><div class="acts"><button class="btn ghost" id="i-more" data-i="g5">Подробнее</button><button class="btn" id="i-buy" data-i="g4">Купить</button></div></div>
+    </article>
+  </div>
+</section>
+
+<section id="bundle">
+  <div class="wrap">
+    <div class="bundle">
+      <div>
+        <span class="tag" data-i="b0">Выгоднее всего</span>
+        <h2 class="display" data-i="b1">Все 7 гайдов <span class="green">одним пакетом</span></h2>
+        <ul data-i="b2">
+          <li>Похудение для девушек</li><li>Похудение для мужчин</li><li>Набор массы для девушек</li><li>Набор массы для мужчин</li>
+          <li>Укрепление спины</li><li>Восстановление после беременности</li><li>Реабилитация после операции</li>
+        </ul>
+      </div>
+      <div>
+        <div class="covers-fan" id="fan" aria-hidden="true"></div>
+        <span class="old" data-i="b3">$69.30</span>
+        <div class="price" data-i="b4">$37</div>
+        <div class="save" data-i="b5">Экономия $32.30 — это 47%</div>
+        <button class="btn" data-buy="bundle" data-i="b6">Купить пакет</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2 class="display" data-i="s0">Как это <span class="green">работает</span></h2></div>
+    <div class="steps">
+      <div class="step" data-i="s1"><h3>Оплатите</h3><p>Выберите гайд или пакет и оплатите онлайн.</p></div>
+      <div class="step" data-i="s2"><h3>Получите на почту</h3><p>Сразу после оплаты гайд придёт на e-mail, который вы укажете.</p></div>
+      <div class="step" data-i="s3"><h3>Начните сегодня</h3><p>Откройте с телефона в зале или распечатайте — план на каждую неделю уже готов.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head"><h2 class="display" data-i="f0">Частые <span class="green">вопросы</span></h2></div>
+    <div class="faq">
+      <details><summary>Я новичок. Подойдёт?</summary><p>Да. Программы рассчитаны на новичков и средний уровень: первые недели — адаптация и обучение технике, дальше нагрузка растёт постепенно.</p></details>
+      <details><summary>Нужен ли зал?</summary><p>Нет. В каждом гайде есть две версии — для дома (коврик, гантели, резинка) и для зала. Их можно совмещать.</p></details>
+      <details><summary>Можно ли начинать после родов или операции сразу?</summary><p>Нет. Гайды «Восстановление после беременности» и «Реабилитация после операции» рассчитаны на тех, кому врач уже разрешил физическую нагрузку. Покажите программу врачу и пропускайте упражнения, которые вам не разрешены.</p></details>
+      <details><summary>У меня болит спина — можно заниматься?</summary><p>Гайд по спине — для профилактики и укрепления без острой боли. При острой боли, боли, отдающей в ногу, онемении или слабости в ногах сначала обратитесь к врачу.</p></details>
+      <details><summary>Я девушка — не стану ли я «перекачанной»?</summary><p>Нет. Женщинам нужен долгий и целенаправленный труд, чтобы набрать заметную мышечную массу. Силовые тренировки делают фигуру подтянутой и рельефной.</p></details>
+      <details><summary>Меню подойдёт, если я не ем мясо?</summary><p>Меню можно адаптировать: мясо и рыбу заменить яйцами, творогом, бобовыми и тофу с сохранением количества белка. В гайде есть формула, чтобы подогнать питание под себя.</p></details>
+      <details><summary>Как я получу файл?</summary><p>После оплаты гайд придёт на вашу почту. Файл остаётся у вас навсегда — его можно открыть на любом устройстве.</p></details>
+      <details><summary>Гарантируете результат?</summary><p>Мы даём проверенную структуру тренировок и питания, но результат зависит от регулярности, сна, здоровья и индивидуальных особенностей, поэтому мы не обещаем конкретных цифр.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="disc"><div class="wrap"><p data-i="d0"><b>Важно.</b> Материалы носят информационный характер, не являются медицинской услугой и не заменяют консультацию врача. Перед началом тренировок и изменения питания проконсультируйтесь со специалистом, особенно при хронических заболеваниях, после родов и операций.</p></div></div>
+</main>
+
+<footer><div class="wrap"><span>© myfitguide.netlify.app, 2026</span><span><a href="impressum.html" data-doc="impressum">Impressum</a></span></div></footer>
+
+<dialog id="gd" aria-labelledby="gd-t">
+  <button class="x" id="gd-x" aria-label="Закрыть / Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="head"><img id="gd-img" alt="" width="92" height="130"><div><div class="meta" id="gd-meta"></div><h3 id="gd-t"></h3></div></div>
+  <p id="gd-for"></p>
+  <ul id="gd-list"></ul>
+  <div class="buy"><div class="price" id="gd-price"></div><button class="btn" id="gd-buy"></button></div>
+</dialog>
+
+<dialog id="soon" aria-labelledby="soon-t">
+  <h3 id="soon-t" data-i="m0">Оплата скоро откроется</h3>
+  <p data-i="m1">Мы подключаем приём платежей. Загляните чуть позже — гайды уже готовы.</p>
+  <form method="dialog"><button class="btn" data-i="m2">Понятно</button></form>
+</dialog>
+
+<script>
+const GUIDES_RU = [
+  { id:"guide-01", t:"Похудение для девушек", m:"8 недель · дома и в зале", f:"Снизить процент жира и подтянуть фигуру без голодовок и бесконечного кардио.", l:["3 силовые тренировки в неделю","Цели по шагам на каждую неделю","Меню ≈ 1 500–1 650 ккал","Что делать, если вес стоит"] },
+  { id:"guide-02", t:"Похудение для мужчин", m:"8 недель · дома и в зале", f:"Убрать живот и снизить процент жира, сохранив силу. Базовые упражнения с понятной прогрессией.", l:["Присед, жим, тяги с подсказками","Домашняя версия с гантелями","Меню ≈ 2 100–2 300 ккал","Как растить рабочие веса"] },
+  { id:"guide-03", t:"Укрепление спины", m:"6 недель · дома и в зале", f:"Сильный корпус и хорошая осанка для тех, кто много сидит. Без острой боли и диагнозов, требующих лечения.", l:["Ежедневный комплекс на 10 минут","Стабильность → выносливость → сила","Советы по рабочему месту и сну","Сбалансированное меню"] },
+  { id:"guide-04", t:"Восстановление после беременности", m:"6 недель · после разрешения врача", f:"Мягкое возвращение к нагрузке: дыхание, тазовое дно, мышцы живота и сила для жизни с малышом.", l:["Тазовое дно и диастаз","Блок про кесарево сечение","Питание при грудном вскармливании","Стоп-сигналы, когда идти к врачу"] },
+  { id:"guide-05", t:"Реабилитация после операции", m:"6 недель · после разрешения врача", f:"Общий план возвращения к движению, когда врач уже разрешил нагрузку. Покажите его врачу и отметьте, что вам можно.", l:["Ходьба и ежедневные упражнения","Постепенная сила: дом, затем зал","Питание для заживления","Дневник самочувствия"] },
+  { id:"guide-06", t:"Набор мышечной массы для мужчин", m:"8 недель · дома и в зале", f:"Стать больше и сильнее без лишнего жира. Сплит «верх/низ» в зале и полноценная домашняя версия.", l:["4 тренировки в неделю в зале","Прогрессия весов по неделям","Меню ≈ 2 900–3 100 ккал","Что делать, если вес не растёт"] },
+  { id:"guide-07", t:"Набор мышечной массы для девушек", m:"8 недель · дома и в зале", f:"Округлые ягодицы, сильные ноги и подтянутый верх — «наполнить» фигуру, а не просто похудеть.", l:["Акцент на ягодицы и ноги","Тренировки верха для пропорций","Меню ≈ 2 000–2 200 ккал","Тренировки с учётом цикла"] },
+];
+const GUIDES_EN = [
+  { id:"guide-01", t:"Weight Loss for Women", m:"8 weeks · home and gym", f:"Lower your body fat and tone your figure without starving yourself or endless cardio.", l:["3 strength workouts a week","Weekly step targets","Meal plan ≈ 1,500–1,650 kcal","What to do when the scale stalls"] },
+  { id:"guide-02", t:"Weight Loss for Men", m:"8 weeks · home and gym", f:"Lose the belly and lower your body fat while keeping your strength. Basic lifts with clear progression.", l:["Squat, press and rows with cues","Home version with dumbbells","Meal plan ≈ 2,100–2,300 kcal","How to increase your weights"] },
+  { id:"guide-03", t:"Strong Back", m:"6 weeks · home and gym", f:"A strong core and good posture for people who sit a lot. Not for acute pain or conditions that need treatment.", l:["Daily 10-minute routine","Stability → endurance → strength","Desk and sleep tips","Balanced meal plan"] },
+  { id:"guide-04", t:"Postpartum Recovery", m:"6 weeks · after your doctor's OK", f:"A gentle return to exercise: breathing, pelvic floor, abs and strength for life with your baby.", l:["Pelvic floor and diastasis","C-section section","Nutrition while breastfeeding","Warning signs: when to see a doctor"] },
+  { id:"guide-05", t:"Rehab after Surgery", m:"6 weeks · after your doctor's OK", f:"A general plan for getting back to movement once your doctor has cleared you. Show it to your doctor and mark what you're allowed to do.", l:["Walking and daily exercises","Gradual strength: home, then gym","Nutrition for healing","Wellbeing diary"] },
+  { id:"guide-06", t:"Muscle Gain for Men", m:"8 weeks · home and gym", f:"Get bigger and stronger without extra fat. An upper/lower split for the gym and a full home version.", l:["4 gym workouts a week","Week-by-week weight progression","Meal plan ≈ 2,900–3,100 kcal","What to do if your weight won't go up"] },
+  { id:"guide-07", t:"Muscle Gain for Women", m:"8 weeks · home and gym", f:"Rounder glutes, strong legs and a toned upper body — build your shape instead of just losing weight.", l:["Focus on glutes and legs","Upper-body work for balance","Meal plan ≈ 2,000–2,200 kcal","Training around your cycle"] },
+];
+const GUIDES_DE = [
+  { id:"guide-01", t:"Abnehmen für Frauen", m:"8 Wochen · zu Hause und im Studio", f:"Körperfett reduzieren und die Figur straffen – ohne Hungern und endloses Cardio.", l:["3 Krafttrainings pro Woche","Schrittziele für jede Woche","Ernährungsplan ≈ 1.500–1.650 kcal","Was tun, wenn das Gewicht stagniert"] },
+  { id:"guide-02", t:"Abnehmen für Männer", m:"8 Wochen · zu Hause und im Studio", f:"Bauch weg und weniger Körperfett, ohne Kraft zu verlieren. Grundübungen mit klarer Steigerung.", l:["Kniebeuge, Drücken, Rudern mit Technik-Tipps","Heimversion mit Kurzhanteln","Ernährungsplan ≈ 2.100–2.300 kcal","So steigerst du deine Gewichte"] },
+  { id:"guide-03", t:"Starker Rücken", m:"6 Wochen · zu Hause und im Studio", f:"Starke Körpermitte und gute Haltung für alle, die viel sitzen. Nicht bei akuten Schmerzen oder behandlungsbedürftigen Diagnosen.", l:["Tägliches 10-Minuten-Programm","Stabilität → Ausdauer → Kraft","Tipps für Arbeitsplatz und Schlaf","Ausgewogener Ernährungsplan"] },
+  { id:"guide-04", t:"Rückbildung nach der Schwangerschaft", m:"6 Wochen · nach ärztlicher Freigabe", f:"Sanfter Wiedereinstieg: Atmung, Beckenboden, Bauchmuskeln und Kraft für den Alltag mit Baby.", l:["Beckenboden und Rektusdiastase","Extra-Teil zum Kaiserschnitt","Ernährung in der Stillzeit","Warnsignale: wann zum Arzt"] },
+  { id:"guide-05", t:"Reha nach einer Operation", m:"6 Wochen · nach ärztlicher Freigabe", f:"Ein allgemeiner Plan für den Weg zurück in die Bewegung, wenn dein Arzt die Belastung freigegeben hat. Zeig ihn deinem Arzt und markiere, was du darfst.", l:["Gehen und tägliche Übungen","Schrittweise Kraft: erst zu Hause, dann im Studio","Ernährung für die Heilung","Befindlichkeits-Tagebuch"] },
+  { id:"guide-06", t:"Muskelaufbau für Männer", m:"8 Wochen · zu Hause und im Studio", f:"Größer und stärker werden ohne überflüssiges Fett. Oberkörper/Unterkörper-Split im Studio und eine vollwertige Heimversion.", l:["4 Studio-Trainings pro Woche","Gewichtssteigerung Woche für Woche","Ernährungsplan ≈ 2.900–3.100 kcal","Was tun, wenn das Gewicht nicht steigt"] },
+  { id:"guide-07", t:"Muskelaufbau für Frauen", m:"8 Wochen · zu Hause und im Studio", f:"Runder Po, starke Beine und ein straffer Oberkörper – die Figur aufbauen statt nur abnehmen.", l:["Fokus auf Po und Beine","Oberkörpertraining für Proportionen","Ernährungsplan ≈ 2.000–2.200 kcal","Training im Einklang mit dem Zyklus"] },
+];
+// Заглушка оплаты: сюда вставить ссылки платёжного сервиса. После оплаты сервис ведёт на thanks.html?item=<id>
+const PAY_LINKS = { "guide-01":"", "guide-02":"", "guide-03":"", "guide-04":"", "guide-05":"", "guide-06":"", "guide-07":"", "bundle":"" };
+function buy(id) { const u = PAY_LINKS[id]; if (u) location.href = u; else document.getElementById("soon").showModal(); }
+
+let GUIDES = GUIDES_RU, COVERS = "img/covers/", ALT = "Обложка: ";
+const N = GUIDES.length, ring = document.getElementById("ring"), dots = document.getElementById("dots"), stage = document.getElementById("stage");
+ring.style.setProperty("--step", (360 / N) + "deg");
+const fan = document.getElementById("fan");
+GUIDES.forEach((g, i) => {
+  const num = String(i + 1).padStart(2, "0");
+  const b = document.createElement("button");
+  b.style.setProperty("--i", i); b.setAttribute("aria-label", g.t);
+  b.innerHTML = `<img src="${COVERS}${num}.webp" alt="${ALT}${g.t}" draggable="false">`;
+  b.onclick = () => { if (swiped) return; go(i); openGuide(); }; ring.append(b);
+  const d = document.createElement("button"); d.setAttribute("aria-label", g.t); d.onclick = () => go(i); dots.append(d);
+  fan.insertAdjacentHTML("beforeend", `<img src="${COVERS}${num}.webp" alt="" width="56" height="79">`);
+});
+let cur = 0, turns = 0;
+function go(i) {
+  // кратчайший путь по кругу, чтобы карусель не «откручивалась» назад
+  let delta = ((i - cur) % N + N) % N; if (delta > N / 2) delta -= N;
+  turns += delta; cur = ((i % N) + N) % N;
+  ring.style.transform = `translateZ(calc(var(--r) * -1)) rotateY(${-turns * 360 / N}deg)`;
+  [...ring.children].forEach((b, k) => b.classList.toggle("on", k === cur));
+  [...dots.children].forEach((b, k) => { b.classList.toggle("on", k === cur); b.toggleAttribute("aria-current", k === cur); });
+  const g = GUIDES[cur];
+  document.getElementById("i-meta").textContent = g.m;
+  document.getElementById("i-title").textContent = g.t;
+  document.getElementById("i-for").textContent = g.f;
+}
+document.getElementById("prev").onclick = () => go(cur - 1);
+document.getElementById("next").onclick = () => go(cur + 1);
+document.getElementById("i-buy").onclick = () => buy(GUIDES[cur].id);
+document.getElementById("i-more").onclick = () => openGuide();
+document.querySelectorAll("[data-buy]").forEach(b => b.onclick = () => buy(b.dataset.buy));
+document.addEventListener("keydown", e => {
+  if (e.target.closest("input,textarea,dialog")) return;
+  const r = stage.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+  if (e.key === "ArrowLeft") go(cur - 1); if (e.key === "ArrowRight") go(cur + 1);
+});
+let x0 = null, swiped = false; // свайп листает карусель и не открывает окно
+stage.addEventListener("pointerdown", e => { x0 = e.clientX; swiped = false; });
+stage.addEventListener("pointerup", e => { if (x0 !== null && Math.abs(e.clientX - x0) > 40) { swiped = true; go(cur + (e.clientX < x0 ? 1 : -1)); } x0 = null; });
+const gd = document.getElementById("gd");
+function openGuide() {
+  const g = GUIDES[cur], $ = id => document.getElementById(id);
+  $("gd-img").src = `${COVERS}${String(cur + 1).padStart(2, "0")}.webp`;
+  $("gd-meta").textContent = g.m; $("gd-t").textContent = g.t; $("gd-for").textContent = g.f;
+  $("gd-list").innerHTML = g.l.map(x => `<li>${x}</li>`).join("");
+  $("gd-price").innerHTML = document.querySelector("#info .price").innerHTML;
+  $("gd-buy").textContent = $("i-buy").textContent;
+  $("gd-img").alt = ALT + g.t;
+  gd.showModal();
+}
+document.getElementById("gd-x").onclick = () => gd.close();
+gd.addEventListener("click", e => { // клик по затемнению вокруг окна (а не по его полям) закрывает
+  const r = gd.getBoundingClientRect();
+  if (e.target === gd && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) gd.close();
+});
+document.getElementById("gd-buy").onclick = () => { gd.close(); buy(GUIDES[cur].id); };
+go(0);
+</script>
+<script>
+// переключатель языков: русский текст берётся из самой страницы, EN/DE — отсюда
+const I18N = {
+en: {
+  n1:"Guides", n2:"Bundle", n3:"FAQ", n4:"App",
+  h0:"Training. Nutrition. A ready plan.",
+  h1:'<span class="green">7 programs</span><span class="w">of training and nutrition</span>',
+  h2:"A 6–8-week program for your goal: weight loss, muscle gain, a healthy back, recovery after childbirth or surgery. At home or in the gym, with a 7-day meal plan.",
+  h3:"Choose a guide", h4:"All 7 at 47% off",
+  c1:"Workouts<br>at home &amp; gym", c2:"Meal plan<br>for 7 days", c3:"Recovery<br>&amp; energy", c4:"Progress<br>tracker",
+  g1:'Choose <span class="green">your guide</span>', g2:"Tap a cover to see what's inside.", g3:"$9.90", g4:"Buy", g5:"Details",
+  b0:"Best value", b1:'All 7 guides <span class="green">in one bundle</span>',
+  b2:"<li>Weight Loss for Women</li><li>Weight Loss for Men</li><li>Muscle Gain for Women</li><li>Muscle Gain for Men</li><li>Strong Back</li><li>Postpartum Recovery</li><li>Rehab after Surgery</li>",
+  b3:"$69.30", b4:"$37", b5:"You save $32.30 — that's 47%", b6:"Buy the bundle",
+  s0:'How it <span class="green">works</span>',
+  s1:"<h3>Pay</h3><p>Choose a guide or the bundle and pay online.</p>",
+  s2:"<h3>Get it by email</h3><p>Right after payment, the guide is sent to the email you provide.</p>",
+  s3:"<h3>Start today</h3><p>Open it on your phone at the gym or print it out — the plan for every week is ready.</p>",
+  f0:'Frequently asked <span class="green">questions</span>',
+  q1:"<summary>I'm a beginner. Is this for me?</summary><p>Yes. The programs are designed for beginners and intermediates: the first weeks are about adapting and learning technique, then the load increases gradually.</p>",
+  q2:"<summary>Do I need a gym?</summary><p>No. Every guide has two versions — for home (mat, dumbbells, resistance band) and for the gym. You can combine them.</p>",
+  q3:"<summary>Can I start right after childbirth or surgery?</summary><p>No. The “Postpartum Recovery” and “Rehab after Surgery” guides are for people whose doctor has already cleared them for exercise. Show the program to your doctor and skip any exercises you're not allowed to do.</p>",
+  q4:"<summary>My back hurts — can I train?</summary><p>The back guide is for prevention and strengthening without acute pain. If you have acute pain, pain radiating into your leg, numbness or weakness in your legs, see a doctor first.</p>",
+  q5:"<summary>I'm a woman — won't I get “bulky”?</summary><p>No. Women need long, focused work to build noticeable muscle. Strength training makes your figure toned and defined.</p>",
+  q6:"<summary>Does the meal plan work if I don't eat meat?</summary><p>Yes, it can be adapted: swap meat and fish for eggs, cottage cheese, legumes and tofu while keeping the same amount of protein. The guide includes a formula to tailor your nutrition.</p>",
+  q7:"<summary>How do I get the file?</summary><p>After payment, the guide arrives in your inbox. The file is yours forever — open it on any device.</p>",
+  q8:"<summary>Do you guarantee results?</summary><p>We give you a proven structure for training and nutrition, but results depend on consistency, sleep, health and individual factors, so we don't promise specific numbers.</p>",
+  d0:"<b>Important.</b> These materials are for information only, are not a medical service and do not replace a doctor's advice. Consult a professional before starting to train or changing your diet, especially if you have chronic conditions or have recently given birth or had surgery.",
+  m0:"Payment opens soon", m1:"We're setting up payments. Please check back a little later — the guides are ready.", m2:"Got it",
+},
+de: {
+  n1:"Guides", n2:"Paket", n3:"FAQ", n4:"App",
+  h0:"Training. Ernährung. Ein fertiger Plan.",
+  h1:'<span class="green">7 Programme</span><span class="w">für Training und Ernährung</span>',
+  h2:"Ein 6–8-Wochen-Programm für dein Ziel: Abnehmen, Muskelaufbau, ein gesunder Rücken, Rückbildung nach der Geburt oder Reha nach einer Operation. Zu Hause oder im Studio, mit Ernährungsplan für 7 Tage.",
+  h3:"Guide wählen", h4:"Alle 7 mit 47 % Rabatt",
+  c1:"Training zu Hause<br>&amp; im Studio", c2:"Ernährungsplan<br>für 7 Tage", c3:"Regeneration<br>&amp; Energie", c4:"Fortschritts-<br>tracker",
+  g1:'Wähle <span class="green">deinen Guide</span>', g2:"Tippe auf ein Cover, um zu sehen, was drin ist.", g3:"9,90 €", g4:"Kaufen", g5:"Details",
+  b0:"Bestes Angebot", b1:'Alle 7 Guides <span class="green">im Paket</span>',
+  b2:"<li>Abnehmen für Frauen</li><li>Abnehmen für Männer</li><li>Muskelaufbau für Frauen</li><li>Muskelaufbau für Männer</li><li>Starker Rücken</li><li>Rückbildung nach der Schwangerschaft</li><li>Reha nach einer Operation</li>",
+  b3:"69,30 €", b4:"37 €", b5:"Du sparst 32,30 € – das sind 47 %", b6:"Paket kaufen",
+  s0:'So <span class="green">funktioniert’s</span>',
+  s1:"<h3>Bezahlen</h3><p>Wähle einen Guide oder das Paket und bezahle online.</p>",
+  s2:"<h3>Per E-Mail erhalten</h3><p>Direkt nach der Zahlung kommt der Guide an die E-Mail-Adresse, die du angibst.</p>",
+  s3:"<h3>Heute starten</h3><p>Öffne ihn im Studio auf dem Handy oder drucke ihn aus – der Plan für jede Woche steht.</p>",
+  f0:'Häufige <span class="green">Fragen</span>',
+  q1:"<summary>Ich bin Anfänger. Passt das für mich?</summary><p>Ja. Die Programme sind für Anfänger und Fortgeschrittene gedacht: In den ersten Wochen geht es um Gewöhnung und Technik, danach steigt die Belastung schrittweise.</p>",
+  q2:"<summary>Brauche ich ein Fitnessstudio?</summary><p>Nein. Jeder Guide hat zwei Versionen – für zu Hause (Matte, Kurzhanteln, Fitnessband) und fürs Studio. Du kannst sie kombinieren.</p>",
+  q3:"<summary>Kann ich direkt nach der Geburt oder einer Operation anfangen?</summary><p>Nein. Die Guides „Rückbildung nach der Schwangerschaft“ und „Reha nach einer Operation“ sind für alle, denen der Arzt Bewegung bereits erlaubt hat. Zeig das Programm deinem Arzt und lass Übungen weg, die dir nicht erlaubt sind.</p>",
+  q4:"<summary>Mir tut der Rücken weh – darf ich trainieren?</summary><p>Der Rücken-Guide dient der Vorbeugung und Kräftigung ohne akute Schmerzen. Bei akuten Schmerzen, Schmerzen, die ins Bein ausstrahlen, Taubheit oder Schwäche in den Beinen geh zuerst zum Arzt.</p>",
+  q5:"<summary>Ich bin eine Frau – werde ich zu muskulös?</summary><p>Nein. Frauen brauchen lange, gezielte Arbeit, um sichtbar Muskeln aufzubauen. Krafttraining macht die Figur straff und definiert.</p>",
+  q6:"<summary>Passt der Ernährungsplan, wenn ich kein Fleisch esse?</summary><p>Ja, er lässt sich anpassen: Fleisch und Fisch durch Eier, Quark, Hülsenfrüchte und Tofu ersetzen und dabei die Eiweißmenge beibehalten. Im Guide steht eine Formel, mit der du die Ernährung an dich anpasst.</p>",
+  q7:"<summary>Wie bekomme ich die Datei?</summary><p>Nach der Zahlung kommt der Guide per E-Mail zu dir. Die Datei gehört dir für immer – öffne sie auf jedem Gerät.</p>",
+  q8:"<summary>Garantiert ihr Ergebnisse?</summary><p>Wir geben dir eine bewährte Struktur für Training und Ernährung, aber das Ergebnis hängt von Regelmäßigkeit, Schlaf, Gesundheit und individuellen Faktoren ab. Deshalb versprechen wir keine konkreten Zahlen.</p>",
+  d0:"<b>Wichtig.</b> Die Materialien dienen nur der Information, sind keine medizinische Leistung und ersetzen keine ärztliche Beratung. Sprich vor Trainingsbeginn und vor einer Ernährungsumstellung mit einer Fachperson – besonders bei chronischen Erkrankungen, nach einer Geburt oder Operation.",
+  m0:"Bezahlung bald verfügbar", m1:"Wir richten gerade die Zahlung ein. Schau bald wieder vorbei – die Guides sind fertig.", m2:"Verstanden",
+}};
+(() => {
+  document.querySelectorAll(".faq details").forEach((d, i) => d.dataset.i = "q" + (i + 1));
+  const els = [...document.querySelectorAll("[data-i]")], RU = {};
+  els.forEach(el => RU[el.dataset.i] = el.innerHTML);
+  const SETS = { ru:[GUIDES_RU, "img/covers/", "Обложка: "], en:[GUIDES_EN, "img/covers/en/", "Cover: "], de:[GUIDES_DE, "img/covers/de/", "Cover: "] };
+  function setLang(l) {
+    if (!SETS[l]) l = "ru";
+    els.forEach(el => el.innerHTML = l === "ru" ? RU[el.dataset.i] : (I18N[l][el.dataset.i] ?? RU[el.dataset.i]));
+    [GUIDES, COVERS, ALT] = SETS[l];
+    document.querySelectorAll("#ring img").forEach((im, i) => { im.src = `${COVERS}${String(i + 1).padStart(2, "0")}.webp`; im.alt = ALT + GUIDES[i].t; });
+    document.querySelectorAll("#ring button, #dots button").forEach((b, i) => b.setAttribute("aria-label", GUIDES[i % N].t));
+    document.querySelectorAll("#fan img").forEach((im, i) => im.src = `${COVERS}${String(i + 1).padStart(2, "0")}.webp`);
+    document.querySelectorAll("[data-doc]").forEach(a => a.href = a.dataset.doc + (l === "ru" ? "" : "." + l) + ".html");
+    document.querySelectorAll(".lang button").forEach(b => { b.classList.toggle("on", b.dataset.l === l); b.setAttribute("aria-pressed", b.dataset.l === l); });
+    const A = { ru:["Предыдущий гайд","Следующий гайд"], en:["Previous guide","Next guide"], de:["Vorheriger Guide","Nächster Guide"] }[l];
+    document.querySelectorAll("[data-a]").forEach((b, k) => b.setAttribute("aria-label", A[k]));
+    document.documentElement.lang = l;
+    try { localStorage.setItem("lang", l); } catch {}
+    go(cur);
+  }
+  document.querySelectorAll(".lang button").forEach(b => b.onclick = () => setLang(b.dataset.l));
+  let saved = null; try { saved = localStorage.getItem("lang"); } catch {}
+  const nav = (navigator.language || "ru").slice(0, 2);
+  setLang(saved || (nav === "de" ? "de" : nav === "en" ? "en" : "ru"));
+})();
+</script>
+<script>
+// заставка: минимум 1,5 с, но не дольше, чем грузится страница (и не больше 5 с, если что-то зависло)
+(() => {
+  const t0 = performance.now(), hide = () => document.getElementById("loader").classList.add("done");
+  const min = document.documentElement.classList.contains("seen") ? 0 : 1300;
+  const done = () => setTimeout(hide, Math.max(0, min - (performance.now() - t0)));
+  if (document.readyState === "complete") done(); else addEventListener("load", done);
+  setTimeout(hide, 5000);
+})();
+</script>
+<script>
+// какие блоки выезжают и откуда (без JS всё видно сразу — класс .js ставится скриптом)
+(() => {
+  const hops = document.querySelectorAll(".icons svg");
+  hops.forEach(el => el.addEventListener("animationend", () => el.classList.remove("hop")));
+  addEventListener("scroll", () => hops.forEach(el => el.classList.add("hop")), { passive: true });
+  const mark = (sel, cls = "", step = 0) => document.querySelectorAll(sel).forEach((el, i) => { el.classList.add("rv", ...cls.split(" ").filter(Boolean)); if (step) el.style.setProperty("--d", i * step + "ms"); });
+  mark(".hero .lined, .hero h1, .hero .lead, .hero .cta", "", 120);
+  mark(".hero .icons > div", "", 90);
+  mark(".sec-head");
+  mark(".stage", "zoom"); mark(".info");
+  mark(".bundle > div:first-child", "left"); mark(".bundle > div:last-child", "right");
+  mark(".step", "", 140); mark(".faq details", "", 60); mark(".disc p");
+  document.querySelectorAll("#i-buy, [data-buy]").forEach(b => b.classList.add("lit"));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add(e.target.classList.contains("lit") ? "on" : "in"); io.unobserve(e.target); } }), { threshold: .2, rootMargin: "0px 0px -8% 0px" });
+  let started = false;
+  const start = () => { if (started) return; started = true; document.querySelectorAll(".rv, .btn.lit").forEach(el => io.observe(el)); };
+  // ждём, пока уйдёт заставка, чтобы первый экран тоже «собрался» на глазах
+  const loader = document.getElementById("loader");
+  new MutationObserver((_, mo) => { if (loader.classList.contains("done")) { mo.disconnect(); start(); } }).observe(loader, { attributes: true });
+  setTimeout(start, 5200);
+})();
+</script>
+</body>
+</html>
