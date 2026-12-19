@@ -356,7 +356,7 @@ function ics() {
   const p2 = (n) => String(n).padStart(2, "0"), dt = `${d.getFullYear()}${p2(d.getMonth() + 1)}${p2(d.getDate())}T${hh}${mm}00`;
   const title = `FitGuide · ${G() ? G().title : t.tabs[3]}`;
   const txt = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//FitGuide//App//EN","BEGIN:VEVENT",`UID:fitguide-${Date.now()}@myfitguide`,`DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
-    `DTSTART:${dt}`,"DURATION:PT1H",`RRULE:FREQ=WEEKLY;BYDAY=${days.map((i) => BY[i]).join(",")}`,`SUMMARY:${title.replace(/[,;]/g, " ")}`,"URL:https://myfitguide.netlify.app/app/",
+    `DTSTART:${dt}`,"DURATION:PT1H",`RRULE:FREQ=WEEKLY;BYDAY=${days.map((i) => BY[i]).join(",")}`,`SUMMARY:${title.replace(/[,;]/g, " ")}`,"URL:https://iluhafitua.github.io/myfitguide/app/",
     "BEGIN:VALARM","ACTION:DISPLAY","TRIGGER:-PT15M",`DESCRIPTION:${title.replace(/[,;]/g, " ")}`,"END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar" })); a.download = "fitguide.ics"; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
